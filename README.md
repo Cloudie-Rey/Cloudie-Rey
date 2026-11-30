@@ -28,7 +28,7 @@ Hi, I'm **Reyaa Divakar** (also known as **Cloudie**), a Mech-E Engineering Stud
 ---
 
 ## 📫 Connect & Profiles
-- 💼 **LinkedIn:** [Reyaa Divakar on LinkedIn](https://www.linkedin.com/in/reyaa-divakar-317143284/)
+- 💼 **LinkedIn:** [Reyaa Divakar on LinkedIn](www.linkedin.com/in/reyaa-divakar)
 - 💻 **GitHub:** [@Cloudie-Rey](https://github.com/Cloudie-Rey)
 - 🔬 **ORCID Research Profile:** [0009-0009-6208-3634](https://orcid.org)
 
