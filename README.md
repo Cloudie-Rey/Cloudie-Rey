@@ -1,4 +1,4 @@
-# Reyaa Divakar (Cloudie-Rey) — Robotics Builder & Hardware Projecteer ☁️✨
+# Reyaa Divakar (Cloudie-Rey) — Mechanical & Robotics Engineering ☁️✨
 
 Hi! I’m **Reyaa Divakar**, a Mechanical Engineering student (Automation & Controls) at the **Colorado School of Mines**. I design, wire, 3D print, and code physical machines from scratch—building everything from bio-inspired learning robots and combat spinners to acoustic rescue sensors and autonomous vision rigs.
 
